@@ -1,0 +1,115 @@
+ 
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RELIVE | Fashion Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #0e0d0d;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: white;
+        }
+
+        .logo {
+            font-size: 32px;
+            letter-spacing: 5px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #111;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: #dedede;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #444;
+        }
+
+        .hero button {
+            padding: 16px 40px;
+            background: #0e0d0d;
+            color: white;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .hero button:hover {
+            background: #444;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111111;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RELIVE</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="products.html">SHOP</a>
+        <a href="cart.html">CART</a>
+        <a href="orders.html">ORDERS</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>RELIVE YOUR STYLE</h1>
+        <p>Discover your style. Define your identity.</p>
+        <button onclick="location.href='products.html'">
+            SHOP NOW
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 RELIVE. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
